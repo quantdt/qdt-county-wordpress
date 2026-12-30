@@ -41,6 +41,11 @@ if grep -rlE "<b>(Warning|Notice|Deprecated|Fatal error)</b>" _site --include=*.
   echo "::error::PHP messages in the pages above"; exit 1
 fi
 
+# The rule for all demos on quantdt.com: no links to the source code, and no "Source code" text.
+if grep -rliE "github\.com/(quantdt|nitingupta2)|>\s*Source code\s*<" _site --include=*.html; then
+  echo "::error::The pages above link to the source code"; exit 1
+fi
+
 # Attack tests on the running site, after the crawl (the guard stops the source after 10 refusals).
 python tools/test_guard.py --origin "$ORIGIN"
 
