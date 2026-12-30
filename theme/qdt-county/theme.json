@@ -1,0 +1,258 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": false,
+    "color": {
+      "custom": false,
+      "customGradient": false,
+      "defaultPalette": false,
+      "defaultGradients": false,
+      "defaultDuotone": false,
+      "duotone": [],
+      "gradients": [],
+      "palette": [
+        {
+          "slug": "pine",
+          "name": "Pine",
+          "color": "#1F4E3D"
+        },
+        {
+          "slug": "pine-dark",
+          "name": "Pine dark",
+          "color": "#163A2D"
+        },
+        {
+          "slug": "pine-light",
+          "name": "Pine light",
+          "color": "#3E7A5E"
+        },
+        {
+          "slug": "link",
+          "name": "Link blue",
+          "color": "#16407F"
+        },
+        {
+          "slug": "ink",
+          "name": "Ink",
+          "color": "#1B2533"
+        },
+        {
+          "slug": "muted",
+          "name": "Muted",
+          "color": "#4A5568"
+        },
+        {
+          "slug": "mist",
+          "name": "Mist",
+          "color": "#F2F5F1"
+        },
+        {
+          "slug": "white",
+          "name": "White",
+          "color": "#FFFFFF"
+        },
+        {
+          "slug": "harvest",
+          "name": "Harvest",
+          "color": "#C98A1B"
+        },
+        {
+          "slug": "harvest-light",
+          "name": "Harvest light",
+          "color": "#F2C14E"
+        },
+        {
+          "slug": "emergency",
+          "name": "Emergency red",
+          "color": "#A4161A"
+        },
+        {
+          "slug": "info",
+          "name": "Information blue",
+          "color": "#E6ECF5"
+        }
+      ]
+    },
+    "typography": {
+      "customFontSize": false,
+      "defaultFontSizes": false,
+      "fluid": false,
+      "dropCap": false,
+      "fontFamilies": [
+        {
+          "slug": "sans",
+          "name": "Public Sans",
+          "fontFamily": "\"Public Sans\", \"Segoe UI\", Arial, sans-serif",
+          "fontFace": [
+            {
+              "fontFamily": "Public Sans",
+              "fontWeight": "400",
+              "fontStyle": "normal",
+              "fontDisplay": "swap",
+              "src": [
+                "file:./assets/fonts/public-sans-latin-400-normal.woff2"
+              ]
+            },
+            {
+              "fontFamily": "Public Sans",
+              "fontWeight": "400",
+              "fontStyle": "italic",
+              "fontDisplay": "swap",
+              "src": [
+                "file:./assets/fonts/public-sans-latin-400-italic.woff2"
+              ]
+            },
+            {
+              "fontFamily": "Public Sans",
+              "fontWeight": "600",
+              "fontStyle": "normal",
+              "fontDisplay": "swap",
+              "src": [
+                "file:./assets/fonts/public-sans-latin-600-normal.woff2"
+              ]
+            },
+            {
+              "fontFamily": "Public Sans",
+              "fontWeight": "700",
+              "fontStyle": "normal",
+              "fontDisplay": "swap",
+              "src": [
+                "file:./assets/fonts/public-sans-latin-700-normal.woff2"
+              ]
+            }
+          ]
+        },
+        {
+          "slug": "serif",
+          "name": "Source Serif 4",
+          "fontFamily": "\"Source Serif 4\", Georgia, serif",
+          "fontFace": [
+            {
+              "fontFamily": "Source Serif 4",
+              "fontWeight": "600",
+              "fontStyle": "normal",
+              "fontDisplay": "swap",
+              "src": [
+                "file:./assets/fonts/source-serif-4-latin-600-normal.woff2"
+              ]
+            },
+            {
+              "fontFamily": "Source Serif 4",
+              "fontWeight": "700",
+              "fontStyle": "normal",
+              "fontDisplay": "swap",
+              "src": [
+                "file:./assets/fonts/source-serif-4-latin-700-normal.woff2"
+              ]
+            }
+          ]
+        }
+      ],
+      "fontSizes": [
+        {
+          "slug": "small",
+          "name": "Small",
+          "size": "0.9375rem"
+        },
+        {
+          "slug": "medium",
+          "name": "Medium",
+          "size": "1.0625rem"
+        },
+        {
+          "slug": "large",
+          "name": "Large",
+          "size": "1.375rem"
+        },
+        {
+          "slug": "x-large",
+          "name": "Extra large",
+          "size": "1.875rem"
+        }
+      ]
+    },
+    "spacing": {
+      "padding": false,
+      "margin": false,
+      "blockGap": false,
+      "units": [
+        "rem",
+        "px",
+        "%"
+      ]
+    },
+    "layout": {
+      "contentSize": "48rem",
+      "wideSize": "75rem"
+    },
+    "border": {
+      "color": false,
+      "radius": false,
+      "style": false,
+      "width": false
+    },
+    "shadow": {
+      "defaultPresets": false
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "#FFFFFF",
+      "text": "#1B2533"
+    },
+    "typography": {
+      "fontFamily": "var(--wp--preset--font-family--sans)",
+      "fontSize": "var(--wp--preset--font-size--medium)",
+      "lineHeight": "1.6"
+    },
+    "elements": {
+      "link": {
+        "color": {
+          "text": "#16407F"
+        },
+        "typography": {
+          "textDecoration": "underline"
+        }
+      },
+      "heading": {
+        "typography": {
+          "fontFamily": "var(--wp--preset--font-family--serif)",
+          "fontWeight": "700",
+          "lineHeight": "1.25"
+        },
+        "color": {
+          "text": "#1F4E3D"
+        }
+      },
+      "h1": {
+        "typography": {
+          "fontSize": "2.25rem"
+        }
+      },
+      "h2": {
+        "typography": {
+          "fontSize": "1.5rem"
+        }
+      },
+      "h3": {
+        "typography": {
+          "fontSize": "1.25rem"
+        }
+      }
+    }
+  },
+  "templateParts": [
+    {
+      "name": "header",
+      "title": "Header",
+      "area": "header"
+    },
+    {
+      "name": "footer",
+      "title": "Footer",
+      "area": "footer"
+    }
+  ],
+  "customTemplates": []
+}

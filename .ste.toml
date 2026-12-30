@@ -3,6 +3,9 @@
 # Files that the check does not read: glob patterns, relative to the root of
 # the repository. The check never reads LICENSE files.
 exclude = [
+  ".shared/**", # The shared content, checked in qdt-county-hugo.
+  "_site/**",
+  "node_modules/**",
 ]
 
 # Technical names: the names of things in this repository's subject field.

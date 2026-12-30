@@ -1,0 +1,18 @@
+{
+  "name": "qdt-county-wordpress",
+  "version": "0.1.0",
+  "private": true,
+  "description": "QDT County website, WordPress version: build tools.",
+  "license": "Apache-2.0",
+  "scripts": {
+    "build": "bash tools/build.sh"
+  },
+  "dependencies": {
+    "@wp-playground/cli": "3.1.73",
+    "pagefind": "1.6.0"
+  },
+  "devDependencies": {
+    "@fontsource/public-sans": "6.0.2",
+    "@fontsource/source-serif-4": "6.0.3"
+  }
+}

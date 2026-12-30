@@ -1,0 +1,55 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "meta": {
+    "title": "QDT County: build of the static copy",
+    "description": "Used by tools/build.sh. The theme, the plugin and the import file come from the bundle next to this file.",
+    "author": "Quantitative Data Technologies"
+  },
+  "preferredVersions": {
+    "php": "8.3",
+    "wp": "latest"
+  },
+  "steps": [
+    {
+      "step": "defineWpConfigConsts",
+      "consts": {
+        "QDT_STATIC_EXPORT": true,
+        "DISALLOW_FILE_EDIT": true,
+        "MEDIA_TRASH": true,
+        "EMPTY_TRASH_DAYS": 30,
+        "WP_DEBUG": true,
+        "WP_DEBUG_DISPLAY": true
+      }
+    },
+    {
+      "step": "installPlugin",
+      "pluginData": {
+        "resource": "bundled",
+        "path": "qdt-county-core.zip"
+      }
+    },
+    {
+      "step": "installTheme",
+      "themeData": {
+        "resource": "bundled",
+        "path": "qdt-county-theme.zip"
+      }
+    },
+    {
+      "step": "mkdir",
+      "path": "/wordpress/wp-content/qdt-import"
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/qdt-import/content.json",
+      "data": {
+        "resource": "bundled",
+        "path": "content.json"
+      }
+    },
+    {
+      "step": "runPHP",
+      "code": "<?php require_once '/wordpress/wp-load.php'; $r = qdt_import('/wordpress/wp-content/qdt-import/content.json', 'http://127.0.0.1:9400/files/'); update_option('qdt_import_result', $r);"
+    }
+  ]
+}

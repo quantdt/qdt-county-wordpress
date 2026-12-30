@@ -50,3 +50,6 @@ desktop.ini
 .playground/
 wordpress/
 vendor/
+.shared/
+import/
+playground-server.log

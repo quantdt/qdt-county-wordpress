@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="QDT County">
+<title>QDT County</title>
+<circle cx="32" cy="32" r="32" fill="#1F4E3D"/>
+<circle cx="32" cy="30" r="13" fill="#F2C14E"/>
+<rect x="29.62" y="12.64" width="4.76" height="6.12" fill="#FFFFFF"/>
+<polygon points="28.26,12.64 32,8.22 35.74,12.64" fill="#FFFFFF"/>
+<rect x="16.36" y="28.28" width="31.28" height="17" fill="#1F4E3D"/>
+<rect x="18.06" y="28.28" width="3.06" height="17" fill="#FFFFFF"/>
+<rect x="26.39" y="28.28" width="3.06" height="17" fill="#FFFFFF"/>
+<rect x="34.72" y="28.28" width="3.06" height="17" fill="#FFFFFF"/>
+<rect x="43.05" y="28.28" width="3.06" height="17" fill="#FFFFFF"/>
+<rect x="15" y="24.88" width="34" height="3.4" fill="#FFFFFF"/>
+<polygon points="13.64,24.88 32,14.68 50.36,24.88" fill="#FFFFFF"/>
+<circle cx="32" cy="21.14" r="1.7" fill="#1F4E3D"/>
+<rect x="14.32" y="45.28" width="35.36" height="1.36" fill="#FFFFFF"/>
+<rect x="12.62" y="46.64" width="38.76" height="1.36" fill="#FFFFFF"/>
+</svg>

@@ -1,0 +1,68 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "meta": {
+    "title": "QDT County: Try the editor",
+    "description": "The QDT County WordPress site in the browser. The visitor uses the editor as a department author. The changes stay in the browser. QDT County is a fictional county.",
+    "author": "Quantitative Data Technologies"
+  },
+  "landingPage": "/wp-admin/edit.php",
+  "preferredVersions": {
+    "php": "8.3",
+    "wp": "latest"
+  },
+  "features": {
+    "networking": true
+  },
+  "steps": [
+    {
+      "step": "defineWpConfigConsts",
+      "consts": {
+        "DISALLOW_FILE_EDIT": true,
+        "MEDIA_TRASH": true,
+        "EMPTY_TRASH_DAYS": 30
+      }
+    },
+    {
+      "step": "installPlugin",
+      "pluginData": {
+        "resource": "url",
+        "url": "https://quantdt.github.io/qdt-county-wordpress/playground/qdt-county-core.zip"
+      }
+    },
+    {
+      "step": "installTheme",
+      "themeData": {
+        "resource": "url",
+        "url": "https://quantdt.github.io/qdt-county-wordpress/playground/qdt-county-theme.zip"
+      }
+    },
+    {
+      "step": "installPlugin",
+      "pluginData": {
+        "resource": "wordpress.org/plugins",
+        "slug": "simple-history"
+      }
+    },
+    {
+      "step": "mkdir",
+      "path": "/wordpress/wp-content/qdt-import"
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/qdt-import/content.json",
+      "data": {
+        "resource": "url",
+        "url": "https://quantdt.github.io/qdt-county-wordpress/playground/content.json"
+      }
+    },
+    {
+      "step": "runPHP",
+      "code": "<?php require_once '/wordpress/wp-load.php'; qdt_import('/wordpress/wp-content/qdt-import/content.json', 'https://quantdt.github.io/qdt-county-wordpress/files/'); wp_insert_user(array('user_login' => 'department-author', 'user_pass' => 'county-demo', 'role' => 'department_author', 'display_name' => 'Demo department author', 'user_email' => 'author@qdtcounty.example'));"
+    },
+    {
+      "step": "login",
+      "username": "department-author",
+      "password": "county-demo"
+    }
+  ]
+}
