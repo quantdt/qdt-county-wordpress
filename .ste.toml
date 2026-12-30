@@ -1,0 +1,20 @@
+# Settings for the STE check (.github/actions/ste-check). See STYLE.md.
+
+# Files that the check does not read: glob patterns, relative to the root of
+# the repository. The check never reads LICENSE files.
+exclude = [
+  "tests/ste/fail.*", # Test input with planted errors. Delete in a showcase.
+]
+
+# Technical names: the names of things in this repository's subject field.
+# The check accepts these names as they are, so the "-ing" check and the word
+# checks do not look at them. Add the names that your showcase uses, and use
+# each name the same way each time.
+technical_names = [
+  "connecting words",
+  "private vulnerability reporting",
+  "secret scanning",
+  "settings",
+  "spelling",
+  "writing rules",
+]
