@@ -3,7 +3,6 @@
 # Files that the check does not read: glob patterns, relative to the root of
 # the repository. The check never reads LICENSE files.
 exclude = [
-  "tests/ste/fail.*", # Test input with planted errors. Delete in a showcase.
 ]
 
 # Technical names: the names of things in this repository's subject field.
@@ -12,6 +11,15 @@ exclude = [
 # each name the same way each time.
 technical_names = [
   "connecting words",
+  "heading",
+  "headings",
+  "hosting",
+  "meeting",
+  "meetings",
+  "Pending Review",
+  "Planning Commission",
+  "Building Inspections",
+  "staging site",
   "private vulnerability reporting",
   "secret scanning",
   "settings",

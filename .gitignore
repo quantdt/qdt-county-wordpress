@@ -45,3 +45,8 @@ desktop.ini
 .vscode/
 .idea/
 *~
+
+# WordPress Playground and local WordPress runs
+.playground/
+wordpress/
+vendor/
