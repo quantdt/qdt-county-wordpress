@@ -701,7 +701,7 @@ function qdt_block_site_footer() {
 		printf( '<li><a href="%s">%s</a></li>', qdt_url( $u ), esc_html( $l ) );
 	}
 	echo '</ul></nav>';
-	echo '<p class="qdt-footer-note">For an emergency, call 911. QDT County is a fictional county. All the people, meetings, documents and numbers on this site are invented. Built by Quantitative Data Technologies (QDT).</p>';
+	echo '<p class="qdt-footer-note">QDT County is a fictional county. All the people, meetings, documents and numbers on this site are invented. Built by Quantitative Data Technologies (QDT).</p>';
 	echo '</div></footer>';
 }
 
